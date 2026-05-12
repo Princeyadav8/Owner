@@ -476,4 +476,4 @@ def show_status(message):
     # Admin section (only visible to admins)
     if user_id in admin_id:
         status += "\n" + "=" * 30 + "\n"
-        status += "👑 **?
+        status += "👑 **"
